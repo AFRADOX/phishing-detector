@@ -52,4 +52,4 @@ Visit: http://localhost:5000
 - Analysis time: ~15ms per URL
 
 ## 👨‍💻 Made by
-Goku007-sys
+Afradox--
